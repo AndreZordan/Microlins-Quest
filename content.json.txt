@@ -1,0 +1,53 @@
+{
+  "arcadeGames": [
+    { "id": "hangman", "title": "Jogo da Forca", "icon": "🤔", "description": "Adivinhe a palavra secreta antes que seja tarde demais.", "unlockCondition": { "type": "level", "value": 2 } },
+    { "id": "word_search", "title": "Caça-Palavras", "icon": "🔎", "description": "Encontre as palavras escondidas em um grid de letras.", "unlockCondition": { "type": "level", "value": 4 } },
+    { "id": "memory_game", "title": "Jogo da Memória", "icon": "🧠", "description": "Teste sua memória encontrando os pares de palavras.", "unlockCondition": { "type": "lesson_completed", "value": "l1" } },
+    { "id": "crossword", "title": "Palavras Cruzadas", "icon": "📝", "description": "Complete as palavras cruzadas com o vocabulário das lições.", "unlockCondition": { "type": "level", "value": 6 } },
+    { "id": "word_scramble", "title": "Word Scramble", "icon": "🔀", "description": "Desembaralhe as letras para formar a palavra correta.", "unlockCondition": { "type": "level", "value": 8 } },
+    { "id": "speed_typing", "title": "Digitação Rápida", "icon": "⌨️", "description": "Digite as palavras em inglês o mais rápido que puder.", "unlockCondition": { "type": "level", "value": 10 } },
+    { "id": "sentence_builder", "title": "Construtor de Frases", "icon": "🏗️", "description": "Ordene as palavras para formar uma frase correta.", "unlockCondition": { "type": "level", "value": 12 } },
+    { "id": "listening_quiz", "title": "Quiz de Escuta", "icon": "🎧", "description": "Ouça a palavra e escolha a opção correta.", "unlockCondition": { "type": "level", "value": 15 } },
+    { "id": "grammar_master", "title": "Mestre da Gramática", "icon": "📖", "description": "Responda perguntas avançadas de gramática.", "unlockCondition": { "type": "level", "value": 18 } },
+    { "id": "final_boss", "title": "Desafio Final", "icon": "🐲", "description": "Um desafio supremo que testa todo o seu conhecimento.", "unlockCondition": { "type": "level", "value": 20 } }
+  ],
+  "shopPrizes": {
+    "microgems": [
+      { "id": "prize_cert", "title": "Certificado", "cost": 50, "icon": "📄" },
+      { "id": "prize_kit", "title": "Kit Microlins", "cost": 100, "icon": "🎁" }
+    ],
+    "coins": [
+      { "id": "avatar_default", "title": "Padrão", "cost": 0, "icon": "👨‍🎓" },
+      { "id": "avatar_astronaut", "title": "Astronauta", "cost": 250, "icon": "🧑‍🚀" }
+    ]
+  },
+  "achievements": [
+    { "id": "pioneer", "title": "Pioneiro", "icon": "🚀", "condition": "(gd) => gd.completedLessons.includes('l1')" },
+    { "id": "apprentice", "title": "Aprendiz", "icon": "🧑‍🏫", "condition": "(gd) => gd.completedLessons.length >= 2" },
+    { "id": "streak10", "title": "Frequência 10", "icon": "🔥", "condition": "(gd) => gd.streak >= 10" }
+  ],
+  "otherActivities": [
+    { "id": "arcade", "title": "Arcade", "icon": "🎮", "description": "Jogue mini-games divertidos!" },
+    { "id": "challenges", "title": "Desafios", "icon": "🏆", "description": "Ganhe recompensas extras!" },
+    { "id": "progress", "title": "Progresso", "icon": "📊", "description": "Veja sua jornada e conquistas." },
+    { "id": "shop", "title": "Loja", "icon": "🎁", "description": "Troque suas moedas e gemas!" }
+  ],
+  "dailyMissions": {
+    "morning": { "title": "☀️ Missão da Manhã", "description": "Aprenda e compartilhe!", "coins": 20, "xp": 50 },
+    "main": { "title": "နေ့ Jornada Principal", "description": "Reforce seu aprendizado.", "coins": 30 },
+    "night": { "title": "🌙 Missão Noturna", "description": "Faça uma revisão rápida.", "coins": 15, "xp": 75 }
+  },
+  "wordOfTheDay": {
+    "word": "Hello", "phrase": "A Palavra do Dia é 'Hello'! Poste com #MicrolinsEnglishQuest!", "hashtag": "#MicrolinsEnglishQuest"
+  },
+  "lessons": [
+    { "id": "l1", "title": "Lição 1: Saudações", "didactic": { "title": "Saudações", "content": [ { "type": "h4", "text": "O Básico" }, { "type": "p", "text": "A saudação mais comum é <code>Hello</code>." } ] }, "flashcards": [ { "word": "Hello", "translation": "Olá" }, { "word": "Goodbye", "translation": "Adeus" } ], "exercise": { "questions": [ { "sentence": ["____, how are you?"], "pt_hint": "(Olá, como vai?)", "options": ["Hello", "Goodbye", "Sorry"], "answer": "Hello" } ] }, "challenge": { "type": "memory-game" } },
+    { "id": "l2", "title": "Lição 2: Apresentações", "didactic": { "title": "Como se apresentar", "content": [ { "type": "h4", "text": "Dizendo seu nome" }, { "type": "p", "text": "Use <code>My name is...</code>" } ] }, "flashcards": [ { "word": "Name", "translation": "Nome" }, { "word": "Happy", "translation": "Feliz" } ], "exercise": { "questions": [ { "sentence": ["____ is your name?"], "pt_hint": "(Qual é o seu nome?)", "options": ["What", "Where", "How"], "answer": "What" } ] }, "challenge": { "type": "memory-game" } }
+  ],
+  "nightMission": {
+    "title": "Quiz Rápido", "questions": [
+      { "text": "Tradução de 'Por favor'?", "options": ["Please", "Thanks", "Sorry"], "answer": "Please" },
+      { "text": "O que 'Goodbye' significa?", "options": ["Oi", "Até logo", "Adeus"], "answer": "Adeus" }
+    ]
+  }
+}
